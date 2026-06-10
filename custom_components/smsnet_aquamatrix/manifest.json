@@ -1,0 +1,11 @@
+{
+  "domain": "smsnet_aquamatrix",
+  "name": "AQUAmatrix SMSnet",
+  "codeowners": ["@quinzico"],
+  "config_flow": true,
+  "documentation": "https://github.com/quinzico/aquamatrix",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/quinzico/aquamatrix/issues",
+  "requirements": [],
+  "version": "1.0.0"
+}

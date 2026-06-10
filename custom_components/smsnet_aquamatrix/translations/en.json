@@ -1,0 +1,57 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "AQUAmatrix SMSnet",
+        "description": "Enter your AQUAmatrix portal credentials.",
+        "data": {
+          "tenant": "Tenant (e.g. SMSnet)",
+          "username": "Username",
+          "password": "Password"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Failed to connect to AQUAmatrix portal.",
+      "invalid_auth": "Invalid authentication credentials.",
+      "unknown": "Unexpected error occurred."
+    },
+    "abort": {
+      "already_configured": "This account is already configured."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "last_reading_value": {
+        "name": "Last reading"
+      },
+      "last_reading_date": {
+        "name": "Last reading date"
+      },
+      "consumption_current_month": {
+        "name": "Current month consumption"
+      },
+      "consumption_previous_month": {
+        "name": "Previous month consumption"
+      },
+      "consumption_current_month_label": {
+        "name": "Current month label"
+      },
+      "billed_last_value": {
+        "name": "Last billed value"
+      },
+      "billed_last_label": {
+        "name": "Last billed label"
+      },
+      "billed_total": {
+        "name": "Total billed"
+      },
+      "debt_total": {
+        "name": "Total debt"
+      },
+      "next_due_date": {
+        "name": "Next due date"
+      }
+    }
+  }
+}
